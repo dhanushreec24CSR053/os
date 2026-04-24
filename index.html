@@ -1,0 +1,79 @@
+<!-- <!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Page Replacement Visualizer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Page Replacement Visualizer</h1>
+
+<div class="controls">
+  <input type="text" id="refString" placeholder="Enter reference string (e.g. 7,0,1,2,0,3)">
+  <input type="number" id="frames" placeholder="Frames">
+
+  <select id="algo">
+    <option value="fifo">FIFO</option>
+    <option value="lru">LRU</option>
+    <option value="optimal">Optimal</option>
+  </select>
+
+  <button onclick="simulate()">Submit</button>
+  <button onclick="resetResults()">Reset</button>
+</div>
+
+<div id="result"></div>
+
+<script src="script.js"></script>
+</body>
+</html> -->
+
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Page Replacement Simulator</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h1>Page Replacement Simulator</h1>
+
+<div class="container">
+
+  <!-- LEFT PANEL -->
+  <div class="panel">
+    <h2>Input</h2>
+    <input id="ref" placeholder="Reference (e.g 1,2,3,4)">
+    <input id="frames" type="number" placeholder="Frames">
+
+    <select id="algo">
+      <option value="fifo">FIFO</option>
+      <option value="lru">LRU</option>
+      <option value="optimal">Optimal</option>
+    </select>
+
+    <button onclick="run()">Run</button>
+    <button onclick="compare()">Compare</button>
+  </div>
+
+  <!-- CENTER -->
+  <div class="panel">
+    <h2>Simulation</h2>
+    <div id="table"></div>
+  </div>
+
+  <!-- RIGHT -->
+  <div class="panel">
+  <h2>Summary</h2>
+  <div id="summary"></div>
+
+  <h3>Graph</h3>
+  <canvas id="graph"></canvas>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

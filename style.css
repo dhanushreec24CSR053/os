@@ -1,0 +1,143 @@
+
+
+/* body {
+  font-family: Arial;
+  text-align: center;
+  background: #601544;
+  color: white;
+}
+
+.controls {
+  margin: 20px;
+}
+
+input, select, button {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  background: #00adb5;
+  color: white;
+  cursor: pointer;
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 70%;
+}
+
+td, th {
+  border: 1px solid white;
+  padding: 10px;
+}
+
+.fault {
+  background-color: red;
+}
+
+.hit {
+  background-color: green;
+}
+
+.best {
+  color: yellow;
+  font-weight: bold;
+} */
+
+/* body {
+  font-family: Arial;
+  text-align: center;
+  background: #e81292ab;
+  color: white;
+}
+
+.controls {
+  margin: 20px;
+}
+
+input, select, button {
+  padding: 10px;
+  margin: 5px;
+  border-radius: 5px;
+  border: none;
+}
+
+button {
+  background: #00adb5;
+  color: white;
+  cursor: pointer;
+}
+
+table {
+  margin: 20px auto;
+  border-collapse: collapse;
+  width: 70%;
+}
+
+td, th {
+  border: 1px solid white;
+  padding: 10px;
+}
+
+.fault { background: red; }
+.hit { background: green; }
+
+canvas {
+  margin-top: 30px;
+} */
+
+body {
+  font-family: Arial;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+
+.container {
+  display: grid;
+  grid-template-columns: 300px 2fr 1fr; /* center bigger */
+  gap: 10px;
+  padding: 20px;
+}
+
+canvas {
+  width: 100% !important;
+  height: 300px !important; /* bigger graph */
+}
+
+.panel {
+  background: #1e293b;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+input, select, button {
+  display: block;
+  width: 90%;
+  margin: 10px auto;
+  padding: 8px;
+}
+
+button {
+  background: #3b82f6;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+td, th {
+  border: 1px solid white;
+  padding: 5px;
+}
+
+.hit { background: green; }
+.fault { background: red; }
